@@ -1,4 +1,5 @@
-# imput data pelanggan 
+# imput data pelanggan
+hallo = input("selamat datang di toko di toko bahan bangunan ada yang bisa kami bantu? (iya/tidak):") 
 nama_pelanggan = input("harap masukkan nama anda: ")
 jumlah_batu_bata = int(input("Masukkan jumlah batu-bata yang anda ingin beli: "))
 jumlah_semen = int(input("Masukkan jumlah karung_semen yang anda ingin beli: "))
@@ -7,7 +8,7 @@ jumlah_semen = int(input("Masukkan jumlah karung_semen yang anda ingin beli: "))
 harga_batu_bata = 100
 harga_semen = 100_000
 
-# Hitung total biaya awal
+# total biaya awal
 total_biaya_awal = (jumlah_batu_bata * harga_batu_bata) + (jumlah_semen * harga_semen)
 
 # diskon
@@ -29,7 +30,7 @@ total_biaya_akhir = float(total_biaya_awal) - diskon_rupiah
 
 # Output pembelian
 print("="*42)
-print("         ESTIMASI BIAYA BAHAN BANGUNAN")
+print("        STRUK BALANJAN ANDA")
 print("="*42)
 print(f"Nama Pelanggan: {nama_pelanggan}")
 print("-"*57)
